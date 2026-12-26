@@ -1,4 +1,4 @@
 ---
 title: Welcome to my blog!
-Content on homepage test!
+Testing content on homepage!
 ---
